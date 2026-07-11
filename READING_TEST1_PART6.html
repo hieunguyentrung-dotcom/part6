@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reading Test 1 – Part 6 (131–146) | Song ngữ & Highlight tự động</title>
+<style>
+:root{--navy:#18275b;--navy2:#2f4a91;--gold:#d59d19;--bg:#f3f6fb;--card:#fff;--text:#20242c;--muted:#667085;--line:#dce3f0;--green:#16794a;--soft:#f8faff;--q1:#ffe58f;--q2:#b7ebc6;--q3:#b8dcff;--q4:#ffc7d5}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.58}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:30px 5vw 26px}
+header h1{margin:0 0 8px;font-size:clamp(1.45rem,3vw,2.05rem)} header p{margin:0;color:#dce6ff;max-width:1050px}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 5vw;display:flex;gap:8px;flex-wrap:wrap;align-items:center;box-shadow:0 3px 10px rgba(26,45,92,.06)}
+.toolbar button{border:1px solid #cdd6e7;background:white;color:var(--navy);font-weight:700;padding:9px 12px;border-radius:9px;cursor:pointer} .toolbar button:hover{background:#eef3ff}
+.progress{margin-left:auto;color:var(--muted);font-weight:700;font-size:.92rem}
+main{max-width:1180px;margin:auto;padding:24px 4vw 80px} .intro{background:#fff8e4;border-left:5px solid var(--gold);padding:14px 16px;border-radius:10px;margin-bottom:20px}
+.exercise-card{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 24px;padding:20px;box-shadow:0 2px 10px rgba(23,43,91,.07)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+.card-top h2{display:inline-block;margin:0 0 0 10px;color:var(--navy);font-size:1.15rem} .doc-type{margin:5px 0 0 2px;color:var(--muted);font-size:.9rem;font-weight:700}
+.exercise-badge{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;padding:7px 13px;font-weight:800}
+.legend{display:flex;gap:6px;flex-wrap:wrap} .legend-chip{border-radius:999px;padding:4px 9px;font-size:.8rem;font-weight:800;color:#26324f;border:1px solid rgba(0,0,0,.1)}
+.legend-chip.q1{background:var(--q1)}.legend-chip.q2{background:var(--q2)}.legend-chip.q3{background:var(--q3)}.legend-chip.q4{background:var(--q4)}
+.action-row{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0} .action{border:0;border-radius:9px;padding:10px 13px;font-weight:800;cursor:pointer;background:#eaf0ff;color:var(--navy)} .action:hover{filter:brightness(.97)}
+.answer-btn{background:#fff0c6}.vi-btn{background:#e7f7ed}.key-btn{background:#f2ebff}
+.reading-grid{display:grid;grid-template-columns:1fr;gap:12px} .passage-panel,.translation-panel{border:1px solid var(--line);border-radius:12px;background:var(--soft);padding:16px}
+.panel-label{font-size:.78rem;font-weight:900;color:var(--navy);letter-spacing:.06em;margin-bottom:10px} .passage-text,.translation-text{font-size:1rem}
+.passage-text p,.translation-text p{margin:.55em 0 1em}
+.translation-panel{display:none;background:#f6fff8;border-color:#cde8d5} .show-vi .translation-panel{display:block} .show-vi .reading-grid{grid-template-columns:1fr 1fr}
+.hl{background:transparent;color:inherit;padding:1px 2px;border-radius:4px;transition:.2s;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.show-keywords .hl.q1{background:var(--q1)}.show-keywords .hl.q2{background:var(--q2)}.show-keywords .hl.q3{background:var(--q3)}.show-keywords .hl.q4{background:var(--q4)}
+.blank{display:inline-block;vertical-align:baseline;border-radius:6px;padding:1px 4px;font-weight:800;color:var(--navy);border-bottom:2px dashed #96a4c4;min-width:92px;text-align:center}
+.blank-answer{display:none} .show-answers .blank-label{display:none} .show-answers .blank-answer{display:inline}
+.show-answers .blank.q1{background:var(--q1);border-bottom-color:#c39a00}.show-answers .blank.q2{background:var(--q2);border-bottom-color:#31914e}.show-answers .blank.q3{background:var(--q3);border-bottom-color:#367eb8}.show-answers .blank.q4{background:var(--q4);border-bottom-color:#be5472}
+.questions-wrap{margin-top:15px} .question-block{position:relative;border:1px solid var(--line);border-left:6px solid var(--navy2);border-radius:12px;padding:15px;margin-top:13px;background:#fff}
+.question-block.q1{border-left-color:#d5a500}.question-block.q2{border-left-color:#40a95f}.question-block.q3{border-left-color:#408fd1}.question-block.q4{border-left-color:#d66583}
+.question-head{display:flex;align-items:center;gap:8px;margin-bottom:5px} .qnum{display:inline-flex;width:42px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:var(--navy);color:#fff;font-weight:900}
+.q-color-dot{width:11px;height:11px;border-radius:50%} .q1 .q-color-dot{background:var(--q1)}.q2 .q-color-dot{background:var(--q2)}.q3 .q-color-dot{background:var(--q3)}.q4 .q-color-dot{background:var(--q4)}
+.question-en{font-weight:800;color:#1f2f66} .question-vi{color:#555;font-style:italic;margin:3px 0 10px}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(240px,1fr));gap:8px} .choice{display:flex;align-items:flex-start;gap:9px;text-align:left;border:1px solid #cfd8ea;background:#fff;padding:10px 11px;border-radius:10px;cursor:pointer;color:var(--text)}
+.choice:hover{background:#f2f5ff;border-color:#9eadd0} .choice.selected{border-color:var(--navy2);box-shadow:0 0 0 2px rgba(47,74,145,.14);background:#eef2ff}
+.letter{min-width:27px;height:27px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#e9eef9;color:var(--navy);font-weight:900} .choice-text{display:block} .choice .en{display:block;font-weight:700} .choice .vi{display:block;color:#5d6470;font-style:italic;margin-top:2px}
+.answer-panel{display:none;margin-top:12px;background:#edf9f1;border:1px solid #b9dfc5;border-radius:10px;padding:12px 14px} .show-answers .answer-panel{display:block}
+.answer-title{font-weight:900;color:var(--green)} .answer-vi{color:#38634a;font-style:italic;margin-bottom:7px} .answer-row{margin-top:5px} .tip{margin-top:8px;background:#fff7dd;border-left:4px solid var(--gold);padding:8px 10px;border-radius:6px}
+.show-answers .choice.correct{background:#e3f7e9;border-color:#55a96c} .show-answers .choice.wrong{background:#fde9e9;border-color:#d46a6a}
+footer{text-align:center;color:var(--muted);padding:20px 5vw 35px;font-size:.88rem}
+@media(max-width:820px){.show-vi .reading-grid{grid-template-columns:1fr}.choices{grid-template-columns:1fr}.progress{width:100%;margin-left:0}}
+@media print{.toolbar,.action-row{display:none!important}.translation-panel{display:block!important}.reading-grid{grid-template-columns:1fr 1fr!important}.hl.q1{background:var(--q1)!important}.hl.q2{background:var(--q2)!important}.hl.q3{background:var(--q3)!important}.hl.q4{background:var(--q4)!important}.blank-label{display:none!important}.blank-answer{display:inline!important}.answer-panel{display:block!important}body{background:#fff}.exercise-card{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<header><h1>📘 READING TEST 1 – PART 6 (131–146)</h1><p>Bản luyện tập song ngữ Anh–Việt. Khi mở đáp án và giải thích, chỗ trống được điền đáp án đúng và các manh mối ngữ pháp/ngữ cảnh trong đoạn văn tự động được highlight.</p></header>
+<div class="toolbar">
+  <button id="allKeys">🔑 Hiện tất cả từ khóa</button>
+  <button id="allVi">🇻🇳 Hiện tất cả bản dịch</button>
+  <button id="allAnswers">✓ Hiện tất cả đáp án</button>
+  <button id="reset">↺ Làm lại</button>
+  <span class="progress" id="progress">Đã chọn 0/16 câu</span>
+</div>
+<main>
+<div class="intro"><b>Hướng dẫn:</b> Chọn đáp án A/B/C/D trước. Khi bấm <b>Hiện đáp án &amp; giải thích</b>, đáp án đúng sẽ xuất hiện ngay tại chỗ trống và các từ/cấu trúc làm căn cứ sẽ tự động được tô màu. Bạn cũng có thể bật từ khóa hoặc bản dịch riêng.</div>
+
+<section class="exercise-card" id="bai-1">
+  <div class="card-top">
+    <div><span class="exercise-badge">Bài 1</span><h2>Questions 131–134</h2><div class="doc-type">Announcement / Thông báo</div></div>
+    <div class="legend"><span class="legend-chip q1">Câu 131</span><span class="legend-chip q2">Câu 132</span><span class="legend-chip q3">Câu 133</span><span class="legend-chip q4">Câu 134</span></div>
+  </div>
+  <div class="action-row">
+    <button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+    <button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+    <button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+  </div>
+  <div class="reading-grid">
+    <div class="passage-panel"><div class="panel-label">ĐOẠN VĂN / READING PASSAGE</div><div class="passage-text">
+<p><span class="hl q1" title="Manh mối cho Câu 131">Come to the Maxley Heights Center for Horticulture and learn how to create a beautiful, eco-friendly garden for your home or business.</span>
+<span class="blank q1"><span class="blank-label">(131) ________.</span><span class="blank-answer">(131) Next Saturday at 4 P.M., we are hosting a free workshop for the public.</span></span>
+<span class="hl q1" title="Manh mối cho Câu 131">We will teach you</span> how to plant a rain garden, which is simply <span class="hl q2" title="Manh mối cho Câu 132">a shallow sunken garden</span>
+<span class="blank q2"><span class="blank-label">(132) ________</span><span class="blank-answer">(132) that uses</span></span>
+a special soil mix to filter pollutants from rainwater flowing from nearby roads and rooftops.</p>
+
+<p>These gardens can be landscaped with native plants and flowers.
+<span class="blank q3"><span class="blank-label">(133) ________</span><span class="blank-answer">(133) Best of all</span></span>,
+<span class="hl q3" title="Manh mối cho Câu 133">rain gardens are always beneficial to the local environment</span>.
+Among other things, <span class="hl q4" title="Manh mối cho Câu 134">rain gardens</span>
+<span class="blank q4"><span class="blank-label">(134) ________</span><span class="blank-answer">(134) they</span></span>
+<span class="hl q4" title="Manh mối cho Câu 134">improve drainage and protect rivers and streams</span>.</p>
+
+<p>To register, visit www.maxley-horticulture.org.</p>
+</div></div>
+    <div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<p>Hãy đến Trung tâm Làm vườn Maxley Heights và học cách tạo ra một khu vườn đẹp, thân thiện với môi trường cho nhà ở hoặc doanh nghiệp của bạn. Vào lúc 4 giờ chiều thứ Bảy tới, chúng tôi sẽ tổ chức một hội thảo miễn phí dành cho công chúng. Chúng tôi sẽ hướng dẫn bạn cách trồng một khu vườn thu nước mưa, tức là một khu vườn trũng nông sử dụng hỗn hợp đất đặc biệt để lọc các chất ô nhiễm trong nước mưa chảy từ đường sá và mái nhà gần đó.</p>
+<p>Những khu vườn này có thể được bố trí bằng cây và hoa bản địa. Điều tuyệt vời nhất là các khu vườn thu nước mưa luôn có lợi cho môi trường địa phương. Ngoài những lợi ích khác, chúng cải thiện khả năng thoát nước và bảo vệ sông suối.</p>
+<p>Để đăng ký, hãy truy cập www.maxley-horticulture.org.</p>
+</div></div>
+  </div>
+  <div class="questions-wrap">
+<div class="question-block q1" data-correct="D">
+  <div class="question-head"><span class="qnum">131</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the sentence that best completes blank (131).</div>
+  <div class="question-vi">Chọn câu phù hợp nhất để hoàn thành chỗ trống (131).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">Children of all ages will enjoy the new exhibits.</span><span class="vi">Trẻ em ở mọi lứa tuổi sẽ thích các khu trưng bày mới.</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">Learn about rainfall patterns across the region.</span><span class="vi">Tìm hiểu về các kiểu lượng mưa trên toàn khu vực.</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">Build a set of simple patio furniture with easy-to-acquire materials.</span><span class="vi">Làm một bộ đồ nội thất sân hiên đơn giản bằng các vật liệu dễ tìm.</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">Next Saturday at 4 P.M., we are hosting a free workshop for the public.</span><span class="vi">Vào lúc 4 giờ chiều thứ Bảy tới, chúng tôi sẽ tổ chức một hội thảo miễn phí dành cho công chúng.</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: D. Next Saturday at 4 P.M., we are hosting a free workshop for the public.</div>
+    <div class="answer-vi">→ Vào lúc 4 giờ chiều thứ Bảy tới, chúng tôi sẽ tổ chức một hội thảo miễn phí dành cho công chúng.</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “Come to … and learn …” + “We will teach you …”</div>
+    <div class="answer-row"><b>Giải thích:</b> Câu trước mời người đọc đến trung tâm để học; câu sau bắt đầu bằng “We will teach you”. Vì vậy, chỗ trống cần giới thiệu một workshop cụ thể. Đáp án D tạo mạch ý tự nhiên nhất.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Câu chèn: luôn đọc ít nhất một câu trước và một câu sau để xác định chức năng của câu cần chèn.</div>
+  </div>
+</div>
+
+<div class="question-block q2" data-correct="D">
+  <div class="question-head"><span class="qnum">132</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (132).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (132).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">to use</span><span class="vi">để sử dụng</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">used to</span><span class="vi">từng / được dùng để</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">by using</span><span class="vi">bằng cách sử dụng</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">that uses</span><span class="vi">mà sử dụng</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: D. that uses</div>
+    <div class="answer-vi">→ mà sử dụng</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “a shallow sunken garden … a special soil mix”</div>
+    <div class="answer-row"><b>Giải thích:</b> Trước chỗ trống là danh từ “garden”, và phần sau mô tả đặc điểm của khu vườn. Cần mệnh đề quan hệ “that uses” để bổ nghĩa cho danh từ số ít.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Mẫu cần nhớ: noun + that + verb.</div>
+  </div>
+</div>
+
+<div class="question-block q3" data-correct="A">
+  <div class="question-head"><span class="qnum">133</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best transition for blank (133).</div>
+  <div class="question-vi">Chọn từ nối phù hợp nhất cho chỗ trống (133).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">Best of all</span><span class="vi">Điều tuyệt vời nhất là</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">For example</span><span class="vi">Ví dụ</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">In any event</span><span class="vi">Dù sao đi nữa</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">As a matter of fact</span><span class="vi">Thực tế là</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: A. Best of all</div>
+    <div class="answer-vi">→ Điều tuyệt vời nhất là</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “rain gardens are always beneficial to the local environment”</div>
+    <div class="answer-row"><b>Giải thích:</b> Câu trước nêu khả năng trang trí khu vườn; câu sau chuyển sang lợi ích nổi bật nhất đối với môi trường. “Best of all” phù hợp với quan hệ tăng tiến này.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Xác định quan hệ logic trước khi chọn từ nối: ví dụ, đối lập, kết quả hay lợi ích nổi bật.</div>
+  </div>
+</div>
+
+<div class="question-block q4" data-correct="B">
+  <div class="question-head"><span class="qnum">134</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best pronoun for blank (134).</div>
+  <div class="question-vi">Chọn đại từ phù hợp nhất cho chỗ trống (134).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">we</span><span class="vi">chúng tôi / chúng ta</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">they</span><span class="vi">chúng</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">both</span><span class="vi">cả hai</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">yours</span><span class="vi">của bạn</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: B. they</div>
+    <div class="answer-vi">→ chúng</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “rain gardens” + plural verbs “improve” and “protect”</div>
+    <div class="answer-row"><b>Giải thích:</b> “They” thay thế cho danh từ số nhiều “rain gardens”. Chủ ngữ số nhiều cũng phù hợp với hai động từ nguyên mẫu “improve” và “protect”.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Kiểm tra danh từ mà đại từ thay thế và sự hòa hợp số ít/số nhiều.</div>
+  </div>
+</div></div>
+</section>
+
+<section class="exercise-card" id="bai-2">
+  <div class="card-top">
+    <div><span class="exercise-badge">Bài 2</span><h2>Questions 135–138</h2><div class="doc-type">Letter / Thư</div></div>
+    <div class="legend"><span class="legend-chip q1">Câu 135</span><span class="legend-chip q2">Câu 136</span><span class="legend-chip q3">Câu 137</span><span class="legend-chip q4">Câu 138</span></div>
+  </div>
+  <div class="action-row">
+    <button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+    <button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+    <button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+  </div>
+  <div class="reading-grid">
+    <div class="passage-panel"><div class="panel-label">ĐOẠN VĂN / READING PASSAGE</div><div class="passage-text">
+<p>31 July<br>
+Akwasi Dombo<br>
+Fourth Avenue<br>
+GA 105<br>
+Accra, Ghana</p>
+
+<p>Dear Mr. Dombo,</p>
+
+<p>Thank you for your
+<span class="blank q1"><span class="blank-label">(135) ________</span><span class="blank-answer">(135) amazing</span></span>
+<span class="hl q1" title="Manh mối cho Câu 135">support</span> in helping me to plan the opening gala for Tokyo’s fashion week.
+The event was a huge success, and I was honored to work with you. I know that our attendees follow your work closely, and they loved the designs you contributed for this event.</p>
+
+<p>Your designs <span class="hl q2" title="Manh mối cho Câu 136">received a lot of</span>
+<span class="blank q2"><span class="blank-label">(136) ________</span><span class="blank-answer">(136) attention</span></span>
+<span class="hl q2" title="Manh mối cho Câu 136">on social media</span>. Shows like this will keep Tokyo on the map as a premier fashion centre.
+<span class="blank q3"><span class="blank-label">(137) ________.</span><span class="blank-answer">(137) Thank you also for your flexibility in planning the event.</span></span>
+<span class="hl q3" title="Manh mối cho Câu 137">I realize that the multiple delays made the planning no easy task.</span>
+The auction
+<span class="blank q4"><span class="blank-label">(138) ________</span><span class="blank-answer">(138) to benefit</span></span>
+our Young Designers Award program <span class="hl q4" title="Manh mối cho Câu 138">is coming up soon</span>, and I look forward to working with you on that as well.</p>
+
+<p>Sincerely,<br>
+Asahi Ishioka<br>
+Director, Japanese Guild of Fashion Designers</p>
+</div></div>
+    <div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<p>Ngày 31 tháng 7<br>
+Akwasi Dombo<br>
+Đại lộ Fourth<br>
+GA 105<br>
+Accra, Ghana</p>
+<p>Kính gửi ông Dombo,</p>
+<p>Cảm ơn ông vì sự hỗ trợ tuyệt vời trong việc giúp tôi lên kế hoạch cho buổi dạ tiệc khai mạc Tuần lễ Thời trang Tokyo. Sự kiện đã thành công lớn, và tôi rất vinh dự được làm việc với ông. Tôi biết rằng những người tham dự theo dõi công việc của ông rất sát sao, và họ rất yêu thích những thiết kế mà ông đã đóng góp cho sự kiện này.</p>
+<p>Các thiết kế của ông đã nhận được rất nhiều sự chú ý trên mạng xã hội. Những chương trình như thế này sẽ giúp Tokyo duy trì vị thế là một trung tâm thời trang hàng đầu. Tôi cũng cảm ơn ông vì sự linh hoạt trong quá trình lên kế hoạch cho sự kiện. Tôi hiểu rằng nhiều lần trì hoãn đã khiến việc lên kế hoạch không hề dễ dàng. Buổi đấu giá nhằm hỗ trợ chương trình Giải thưởng Nhà thiết kế Trẻ của chúng tôi sắp diễn ra, và tôi mong được tiếp tục làm việc với ông trong sự kiện đó.</p>
+<p>Trân trọng,<br>Asahi Ishioka<br>Giám đốc, Hiệp hội Nhà thiết kế Thời trang Nhật Bản</p>
+</div></div>
+  </div>
+  <div class="questions-wrap">
+<div class="question-block q1" data-correct="C">
+  <div class="question-head"><span class="qnum">135</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (135).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (135).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">amazed</span><span class="vi">kinh ngạc</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">amazement</span><span class="vi">sự kinh ngạc</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">amazing</span><span class="vi">tuyệt vời / đáng kinh ngạc</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">amazingly</span><span class="vi">một cách đáng kinh ngạc</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: C. amazing</div>
+    <div class="answer-vi">→ tuyệt vời</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “your ___ support”</div>
+    <div class="answer-row"><b>Giải thích:</b> Sau tính từ sở hữu “your” và trước danh từ “support” cần một tính từ. “Amazing” bổ nghĩa cho “support”; “amazed” thường mô tả cảm xúc của người.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Nhìn vị trí trong cụm danh từ: possessive adjective + adjective + noun.</div>
+  </div>
+</div>
+
+<div class="question-block q2" data-correct="A">
+  <div class="question-head"><span class="qnum">136</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (136).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (136).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">attention</span><span class="vi">sự chú ý</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">proposals</span><span class="vi">các đề xuất</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">innovation</span><span class="vi">sự đổi mới</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">criticism</span><span class="vi">sự chỉ trích</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: A. attention</div>
+    <div class="answer-vi">→ sự chú ý</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “received a lot of … on social media”</div>
+    <div class="answer-row"><b>Giải thích:</b> Cụm tự nhiên là “receive a lot of attention” — nhận được nhiều sự chú ý. Ngữ cảnh đang khen thiết kế, nên “criticism” không phù hợp.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Học theo cụm: receive/get/attract attention.</div>
+  </div>
+</div>
+
+<div class="question-block q3" data-correct="B">
+  <div class="question-head"><span class="qnum">137</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the sentence that best completes blank (137).</div>
+  <div class="question-vi">Chọn câu phù hợp nhất để hoàn thành chỗ trống (137).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">Several other events have gone surprisingly well.</span><span class="vi">Một số sự kiện khác đã diễn ra tốt đẹp ngoài mong đợi.</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">Thank you also for your flexibility in planning the event.</span><span class="vi">Tôi cũng cảm ơn ông vì sự linh hoạt trong quá trình lên kế hoạch cho sự kiện.</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">Please stop by our office the next time you are in the city.</span><span class="vi">Vui lòng ghé văn phòng của chúng tôi vào lần tới khi ông đến thành phố.</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">Tokyo is a top tourism destination for many reasons.</span><span class="vi">Tokyo là một điểm đến du lịch hàng đầu vì nhiều lý do.</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: B. Thank you also for your flexibility in planning the event.</div>
+    <div class="answer-vi">→ Tôi cũng cảm ơn ông vì sự linh hoạt trong quá trình lên kế hoạch cho sự kiện.</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “multiple delays made the planning no easy task”</div>
+    <div class="answer-row"><b>Giải thích:</b> Câu sau đề cập nhiều lần trì hoãn khiến việc lập kế hoạch khó khăn. Vì vậy, lời cảm ơn về “flexibility” liên kết trực tiếp và logic nhất.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Ở câu chèn, tìm từ khóa quan hệ: delays ↔ flexibility.</div>
+  </div>
+</div>
+
+<div class="question-block q4" data-correct="B">
+  <div class="question-head"><span class="qnum">138</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (138).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (138).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">will benefit</span><span class="vi">sẽ mang lại lợi ích</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">to benefit</span><span class="vi">nhằm hỗ trợ / mang lại lợi ích</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">has benefited</span><span class="vi">đã mang lại lợi ích</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">benefits</span><span class="vi">mang lại lợi ích</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: B. to benefit</div>
+    <div class="answer-vi">→ nhằm hỗ trợ</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “The auction … is coming up soon”</div>
+    <div class="answer-row"><b>Giải thích:</b> Câu đã có động từ chính “is coming up”. “To benefit” là cụm nguyên mẫu chỉ mục đích của buổi đấu giá, không tạo thêm một động từ chia thì cạnh tranh với động từ chính.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Khi câu đã có động từ chính, cân nhắc to V để chỉ mục đích.</div>
+  </div>
+</div></div>
+</section>
+
+<section class="exercise-card" id="bai-3">
+  <div class="card-top">
+    <div><span class="exercise-badge">Bài 3</span><h2>Questions 139–142</h2><div class="doc-type">E-mail / Thư điện tử</div></div>
+    <div class="legend"><span class="legend-chip q1">Câu 139</span><span class="legend-chip q2">Câu 140</span><span class="legend-chip q3">Câu 141</span><span class="legend-chip q4">Câu 142</span></div>
+  </div>
+  <div class="action-row">
+    <button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+    <button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+    <button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+  </div>
+  <div class="reading-grid">
+    <div class="passage-panel"><div class="panel-label">ĐOẠN VĂN / READING PASSAGE</div><div class="passage-text">
+<p>From: Patron Services &lt;patronservices@menachinlibrary.org&gt;<br>
+To: Edgar Hughes &lt;hughese98@villachesta.com&gt;<br>
+Subject: Card expiration date approaching<br>
+Date: December 3</p>
+
+<p>Dear Mr. Hughes,</p>
+
+<p>Please be advised that <span class="hl q1" title="Manh mối cho Câu 139">your Mena Chin Library card</span> will expire one month from today.
+<span class="blank q1"><span class="blank-label">(139) ________</span><span class="blank-answer">(139) It</span></span>
+must be renewed if you intend to keep your membership for the coming year.</p>
+
+<p><span class="blank q2"><span class="blank-label">(140) ________.</span><span class="blank-answer">(140) Renewal must be completed at least one week before your card expires.</span></span>
+<span class="hl q2" title="Manh mối cho Câu 140">This can be done at the information desk at any branch location.</span></p>
+
+<p><span class="blank q3"><span class="blank-label">(141) ________</span><span class="blank-answer">(141) Should</span></span>
+<span class="hl q3" title="Manh mối cho Câu 141">you decide to close your account, no action is necessary</span>.
+Failure to complete your renewal by the
+<span class="blank q4"><span class="blank-label">(142) ________</span><span class="blank-answer">(142) specified</span></span>
+<span class="hl q4" title="Manh mối cho Câu 142">date</span> will result in the expiration of your library privileges.</p>
+
+<p>If you have any questions about this notice, or about general library services, you may reply directly to this e-mail.</p>
+
+<p>Sincerely,<br>Patron Services</p>
+</div></div>
+    <div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<p>Từ: Bộ phận Dịch vụ Bạn đọc<br>
+Đến: Edgar Hughes<br>
+Chủ đề: Ngày hết hạn thẻ đang đến gần<br>
+Ngày: 3 tháng 12</p>
+<p>Kính gửi ông Hughes,</p>
+<p>Xin lưu ý rằng thẻ Thư viện Mena Chin của ông sẽ hết hạn sau một tháng kể từ hôm nay. Thẻ này phải được gia hạn nếu ông muốn duy trì tư cách thành viên trong năm tới.</p>
+<p>Việc gia hạn phải được hoàn tất ít nhất một tuần trước khi thẻ hết hạn. Việc này có thể được thực hiện tại quầy thông tin ở bất kỳ chi nhánh nào.</p>
+<p>Nếu ông quyết định đóng tài khoản, thì không cần thực hiện hành động nào. Việc không hoàn tất gia hạn trước ngày đã được quy định sẽ dẫn đến việc quyền sử dụng thư viện của ông hết hiệu lực.</p>
+<p>Nếu ông có bất kỳ câu hỏi nào về thông báo này hoặc về các dịch vụ thư viện nói chung, ông có thể trả lời trực tiếp e-mail này.</p>
+<p>Trân trọng,<br>Bộ phận Dịch vụ Bạn đọc</p>
+</div></div>
+  </div>
+  <div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+  <div class="question-head"><span class="qnum">139</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (139).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (139).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">It</span><span class="vi">Nó / Thẻ này</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">You</span><span class="vi">Ông / Bạn</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">Our</span><span class="vi">Của chúng tôi</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">Each</span><span class="vi">Mỗi</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: A. It</div>
+    <div class="answer-vi">→ Nó / Thẻ này</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> Antecedent: “your Mena Chin Library card”</div>
+    <div class="answer-row"><b>Giải thích:</b> “It” thay thế cho “your Mena Chin Library card”. “Card” là danh từ số ít, nên đại từ chủ ngữ số ít “it” là lựa chọn đúng.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Xác định danh từ đứng trước mà đại từ cần thay thế.</div>
+  </div>
+</div>
+
+<div class="question-block q2" data-correct="C">
+  <div class="question-head"><span class="qnum">140</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the sentence that best completes blank (140).</div>
+  <div class="question-vi">Chọn câu phù hợp nhất để hoàn thành chỗ trống (140).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">To sign up for a card, visit your local library branch.</span><span class="vi">Để đăng ký thẻ, hãy đến chi nhánh thư viện địa phương.</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">For questions about library membership, please visit our Web site.</span><span class="vi">Nếu có câu hỏi về tư cách thành viên thư viện, vui lòng truy cập trang web của chúng tôi.</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">Renewal must be completed at least one week before your card expires.</span><span class="vi">Việc gia hạn phải được hoàn tất ít nhất một tuần trước khi thẻ hết hạn.</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">You may opt out of this program at any time.</span><span class="vi">Ông có thể rút khỏi chương trình này bất cứ lúc nào.</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: C. Renewal must be completed at least one week before your card expires.</div>
+    <div class="answer-vi">→ Việc gia hạn phải được hoàn tất ít nhất một tuần trước khi thẻ hết hạn.</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> The following sentence begins: “This can be done …”</div>
+    <div class="answer-row"><b>Giải thích:</b> Đại từ “This” ở câu sau cần chỉ một hành động vừa được nêu. Chỉ đáp án C nêu hành động “renewal” có thể được thực hiện tại quầy thông tin.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Ở câu chèn, chú ý đại từ liên kết như this, that, these, they.</div>
+  </div>
+</div>
+
+<div class="question-block q3" data-correct="B">
+  <div class="question-head"><span class="qnum">141</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (141).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (141).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">Also</span><span class="vi">Ngoài ra</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">Should</span><span class="vi">Nếu / Trong trường hợp</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">Because</span><span class="vi">Bởi vì</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">Although</span><span class="vi">Mặc dù</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: B. Should</div>
+    <div class="answer-vi">→ Nếu / Trong trường hợp</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “Should you decide …” = “If you decide …”</div>
+    <div class="answer-row"><b>Giải thích:</b> Đây là đảo ngữ điều kiện trang trọng: “Should + S + V” có nghĩa tương đương “If + S + V”. Vì vậy “Should you decide …” là cấu trúc hoàn chỉnh.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Ghi nhớ: Should + S + V = If + S + V.</div>
+  </div>
+</div>
+
+<div class="question-block q4" data-correct="C">
+  <div class="question-head"><span class="qnum">142</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (142).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (142).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">specifically</span><span class="vi">một cách cụ thể</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">specifics</span><span class="vi">các chi tiết cụ thể</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">specified</span><span class="vi">đã được quy định</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">specificity</span><span class="vi">tính cụ thể</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: C. specified</div>
+    <div class="answer-vi">→ đã được quy định</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “the ___ date”</div>
+    <div class="answer-row"><b>Giải thích:</b> Trước danh từ “date” cần một tính từ. “Specified” là tính từ/phân từ mang nghĩa “đã được quy định”, tạo thành cụm “the specified date”.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Nhận diện từ loại dựa vào vị trí: article + adjective + noun.</div>
+  </div>
+</div></div>
+</section>
+
+<section class="exercise-card" id="bai-4">
+  <div class="card-top">
+    <div><span class="exercise-badge">Bài 4</span><h2>Questions 143–146</h2><div class="doc-type">Letter / Thư giới thiệu dịch vụ</div></div>
+    <div class="legend"><span class="legend-chip q1">Câu 143</span><span class="legend-chip q2">Câu 144</span><span class="legend-chip q3">Câu 145</span><span class="legend-chip q4">Câu 146</span></div>
+  </div>
+  <div class="action-row">
+    <button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+    <button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+    <button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+  </div>
+  <div class="reading-grid">
+    <div class="passage-panel"><div class="panel-label">ĐOẠN VĂN / READING PASSAGE</div><div class="passage-text">
+<p>April 7<br>
+Naomi Burwell<br>
+43 Waymire Road<br>
+South Portland, ME 04109</p>
+
+<p>Dear Ms. Burwell,</p>
+
+<p>I am Omar Ridha, the manager of Droplight Studio.
+<span class="blank q1"><span class="blank-label">(143) ________.</span><span class="blank-answer">(143) I would like to introduce you to our business.</span></span>
+<span class="hl q1" title="Manh mối cho Câu 143">We offer a full range of photography services for real estate professionals like you.</span>
+We take pride in composing interior and exterior shots that make a property look its best.</p>
+
+<p>Droplight Studio <span class="hl q2" title="Manh mối cho Câu 144">spares no effort in</span>
+<span class="blank q2"><span class="blank-label">(144) ________</span><span class="blank-answer">(144) creating</span></span>
+<span class="hl q2" title="Manh mối cho Câu 144">superior digital images</span>.
+<span class="blank q3"><span class="blank-label">(145) ________</span><span class="blank-answer">(145) Indeed</span></span>,
+<span class="hl q3" title="Manh mối cho Câu 145">our professional-grade equipment, lighting, and staging techniques allow us to highlight the best features of a property</span>.
+And once the photo shoot is over, <span class="hl q4" title="Manh mối cho Câu 146">every image</span>
+<span class="blank q4"><span class="blank-label">(146) ________</span><span class="blank-answer">(146) receives</span></span>
+expert editing. All these services come standard in every package.</p>
+
+<p>Please visit our Web site to view our work as well as our pricing and scheduling information. We are happy to work with you to customize orders.</p>
+
+<p>Sincerely,<br>
+Omar Ridha<br>
+Droplight Studio</p>
+</div></div>
+    <div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<p>Ngày 7 tháng 4<br>
+Naomi Burwell<br>
+43 Waymire Road<br>
+South Portland, ME 04109</p>
+<p>Kính gửi bà Burwell,</p>
+<p>Tôi là Omar Ridha, quản lý của Droplight Studio. Tôi muốn giới thiệu với bà về doanh nghiệp của chúng tôi. Chúng tôi cung cấp đầy đủ các dịch vụ nhiếp ảnh dành cho các chuyên gia bất động sản như bà. Chúng tôi tự hào trong việc thực hiện các bức ảnh nội thất và ngoại thất giúp bất động sản trông đẹp nhất.</p>
+<p>Droplight Studio không tiếc công sức trong việc tạo ra những hình ảnh kỹ thuật số chất lượng vượt trội. Quả thực, thiết bị chuyên nghiệp, ánh sáng và kỹ thuật dàn dựng của chúng tôi cho phép làm nổi bật những đặc điểm tốt nhất của bất động sản. Và sau khi buổi chụp ảnh kết thúc, mỗi hình ảnh đều được chỉnh sửa chuyên nghiệp. Tất cả những dịch vụ này đều được bao gồm tiêu chuẩn trong mọi gói dịch vụ.</p>
+<p>Vui lòng truy cập trang web của chúng tôi để xem các sản phẩm cũng như thông tin về giá và lịch làm việc. Chúng tôi sẵn lòng phối hợp với bà để tùy chỉnh đơn hàng.</p>
+<p>Trân trọng,<br>Omar Ridha<br>Droplight Studio</p>
+</div></div>
+  </div>
+  <div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+  <div class="question-head"><span class="qnum">143</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the sentence that best completes blank (143).</div>
+  <div class="question-vi">Chọn câu phù hợp nhất để hoàn thành chỗ trống (143).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">I would like to introduce you to our business.</span><span class="vi">Tôi muốn giới thiệu với bà về doanh nghiệp của chúng tôi.</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">Great photographs can make your property stand out.</span><span class="vi">Những bức ảnh đẹp có thể giúp bất động sản của bà nổi bật.</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">We are looking forward to your visit.</span><span class="vi">Chúng tôi mong chờ chuyến thăm của bà.</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">It was the first studio of its kind to open in this area.</span><span class="vi">Đây là studio đầu tiên thuộc loại hình này mở tại khu vực.</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: A. I would like to introduce you to our business.</div>
+    <div class="answer-vi">→ Tôi muốn giới thiệu với bà về doanh nghiệp của chúng tôi.</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> Self-introduction → description of the studio’s services</div>
+    <div class="answer-row"><b>Giải thích:</b> Người viết vừa tự giới thiệu là quản lý Droplight Studio, rồi ngay sau đó mô tả dịch vụ của công ty. Đáp án A tạo câu chuyển tự nhiên từ giới thiệu cá nhân sang giới thiệu doanh nghiệp.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Xác định chức năng của đoạn: thư này nhằm giới thiệu và quảng bá dịch vụ.</div>
+  </div>
+</div>
+
+<div class="question-block q2" data-correct="B">
+  <div class="question-head"><span class="qnum">144</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (144).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (144).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">researching</span><span class="vi">nghiên cứu</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">creating</span><span class="vi">tạo ra</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">purchasing</span><span class="vi">mua</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">displaying</span><span class="vi">trưng bày</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: B. creating</div>
+    <div class="answer-vi">→ tạo ra</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “spares no effort in ___ superior digital images”</div>
+    <div class="answer-row"><b>Giải thích:</b> Sau giới từ “in” cần V-ing. Về nghĩa, studio nhiếp ảnh “creating superior digital images” là phù hợp nhất.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Cấu trúc: spare no effort in + V-ing.</div>
+  </div>
+</div>
+
+<div class="question-block q3" data-correct="D">
+  <div class="question-head"><span class="qnum">145</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best transition for blank (145).</div>
+  <div class="question-vi">Chọn từ nối phù hợp nhất cho chỗ trống (145).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">If not</span><span class="vi">Nếu không</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">By comparison</span><span class="vi">Khi so sánh</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">Otherwise</span><span class="vi">Nếu không thì</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">Indeed</span><span class="vi">Quả thực</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: D. Indeed</div>
+    <div class="answer-vi">→ Quả thực</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> The next sentence gives supporting evidence: equipment, lighting, and staging techniques.</div>
+    <div class="answer-row"><b>Giải thích:</b> Câu trước khẳng định studio tạo ra hình ảnh chất lượng cao; câu sau đưa bằng chứng về thiết bị và kỹ thuật chuyên nghiệp. “Indeed” dùng để nhấn mạnh và xác nhận thêm ý trước.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Indeed thường mở đầu câu cung cấp bằng chứng hoặc khẳng định mạnh hơn cho ý trước.</div>
+  </div>
+</div>
+
+<div class="question-block q4" data-correct="A">
+  <div class="question-head"><span class="qnum">146</span><span class="q-color-dot"></span></div>
+  <div class="question-en">Choose the best answer for blank (146).</div>
+  <div class="question-vi">Chọn đáp án phù hợp nhất cho chỗ trống (146).</div>
+  <div class="choices"><button class="choice" type="button" data-letter="A">
+<span class="letter">A</span><span class="choice-text"><span class="en">receives</span><span class="vi">nhận / được</span></span>
+</button>
+<button class="choice" type="button" data-letter="B">
+<span class="letter">B</span><span class="choice-text"><span class="en">is receiving</span><span class="vi">đang nhận</span></span>
+</button>
+<button class="choice" type="button" data-letter="C">
+<span class="letter">C</span><span class="choice-text"><span class="en">had received</span><span class="vi">đã nhận trước đó</span></span>
+</button>
+<button class="choice" type="button" data-letter="D">
+<span class="letter">D</span><span class="choice-text"><span class="en">had to receive</span><span class="vi">đã phải nhận</span></span>
+</button></div>
+  <div class="answer-panel">
+    <div class="answer-title">✓ Đáp án đúng: A. receives</div>
+    <div class="answer-vi">→ nhận / được</div>
+    <div class="answer-row"><b>Dẫn chứng / Cấu trúc:</b> “every image” + a general description of standard services</div>
+    <div class="answer-row"><b>Giải thích:</b> Đoạn văn mô tả quy trình dịch vụ thường xuyên nên dùng hiện tại đơn. “Every image” là chủ ngữ số ít, vì vậy động từ thêm -s: “receives”.</div>
+    <div class="tip"><b>Mẹo làm bài:</b> Every + danh từ số ít → động từ số ít ở hiện tại đơn.</div>
+  </div>
+</div></div>
+</section>
+</main>
+<footer>READING TEST 1 – PART 6 · Questions 131–146 · Bilingual Practice</footer>
+<script>
+const cards=[...document.querySelectorAll('.exercise-card')];
+function updateProgress(){
+  const total=document.querySelectorAll('.question-block').length;
+  const selected=document.querySelectorAll('.question-block .choice.selected').length;
+  document.getElementById('progress').textContent=`Đã chọn ${selected}/${total} câu`;
+}
+function setKeywordState(card,show,auto=false){
+  card.classList.toggle('show-keywords',show);
+  card.querySelector('.key-btn').textContent=show?'🔑 Ẩn từ khóa':'🔑 Hiện từ khóa';
+  if(auto && show)card.dataset.answerAutoKeywords='1';
+  if(!show)delete card.dataset.answerAutoKeywords;
+}
+function setAnswers(card,show){
+  card.classList.toggle('show-answers',show);
+  card.querySelectorAll('.question-block').forEach(q=>{
+    const correct=q.dataset.correct;
+    q.querySelectorAll('.choice').forEach(c=>{
+      c.classList.remove('correct','wrong');
+      if(show && c.dataset.letter===correct)c.classList.add('correct');
+      if(show && c.classList.contains('selected') && c.dataset.letter!==correct)c.classList.add('wrong');
+    });
+  });
+  if(show){
+    if(!card.classList.contains('show-keywords'))setKeywordState(card,true,true);
+  }else if(card.dataset.answerAutoKeywords==='1'){
+    setKeywordState(card,false);
+  }
+}
+document.addEventListener('click',e=>{
+  const choice=e.target.closest('.choice');
+  if(choice){
+    const q=choice.closest('.question-block');
+    q.querySelectorAll('.choice').forEach(c=>c.classList.remove('selected','wrong'));
+    choice.classList.add('selected');
+    if(choice.closest('.exercise-card').classList.contains('show-answers') && choice.dataset.letter!==q.dataset.correct)choice.classList.add('wrong');
+    updateProgress(); return;
+  }
+  const card=e.target.closest('.exercise-card'); if(!card)return;
+  if(e.target.closest('.key-btn')){delete card.dataset.answerAutoKeywords;setKeywordState(card,!card.classList.contains('show-keywords'));}
+  if(e.target.closest('.vi-btn')){card.classList.toggle('show-vi');e.target.closest('.vi-btn').textContent=card.classList.contains('show-vi')?'🇻🇳 Ẩn bản dịch':'🇻🇳 Hiện bản dịch';}
+  if(e.target.closest('.answer-btn')){const show=!card.classList.contains('show-answers');setAnswers(card,show);e.target.closest('.answer-btn').textContent=show?'✓ Ẩn đáp án & giải thích':'✓ Hiện đáp án & giải thích';}
+});
+document.getElementById('allKeys').onclick=function(){
+  const show=!cards.every(c=>c.classList.contains('show-keywords'));
+  cards.forEach(c=>{delete c.dataset.answerAutoKeywords;setKeywordState(c,show)});
+  this.textContent=show?'🔑 Ẩn tất cả từ khóa':'🔑 Hiện tất cả từ khóa';
+};
+document.getElementById('allVi').onclick=function(){
+  const show=!cards.every(c=>c.classList.contains('show-vi'));
+  cards.forEach(c=>{c.classList.toggle('show-vi',show);c.querySelector('.vi-btn').textContent=show?'🇻🇳 Ẩn bản dịch':'🇻🇳 Hiện bản dịch';});
+  this.textContent=show?'🇻🇳 Ẩn tất cả bản dịch':'🇻🇳 Hiện tất cả bản dịch';
+};
+document.getElementById('allAnswers').onclick=function(){
+  const show=!cards.every(c=>c.classList.contains('show-answers'));
+  cards.forEach(c=>{setAnswers(c,show);c.querySelector('.answer-btn').textContent=show?'✓ Ẩn đáp án & giải thích':'✓ Hiện đáp án & giải thích';});
+  this.textContent=show?'✓ Ẩn tất cả đáp án':'✓ Hiện tất cả đáp án';
+};
+document.getElementById('reset').onclick=function(){
+  document.querySelectorAll('.choice').forEach(c=>c.classList.remove('selected','correct','wrong'));
+  cards.forEach(c=>{
+    c.classList.remove('show-answers','show-keywords','show-vi'); delete c.dataset.answerAutoKeywords;
+    c.querySelector('.answer-btn').textContent='✓ Hiện đáp án & giải thích';
+    c.querySelector('.key-btn').textContent='🔑 Hiện từ khóa';
+    c.querySelector('.vi-btn').textContent='🇻🇳 Hiện bản dịch';
+  });
+  document.getElementById('allAnswers').textContent='✓ Hiện tất cả đáp án';
+  document.getElementById('allKeys').textContent='🔑 Hiện tất cả từ khóa';
+  document.getElementById('allVi').textContent='🇻🇳 Hiện tất cả bản dịch';
+  updateProgress(); window.scrollTo({top:0,behavior:'smooth'});
+};
+updateProgress();
+</script>
+</body>
+</html>
